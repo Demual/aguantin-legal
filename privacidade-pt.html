@@ -50,7 +50,7 @@
 </ul>
 
 <h2>Dados que ficam só no seu celular</h2>
-<p>Estas informações são guardadas no armazenamento privado do aplicativo e não saem dele. Elas desaparecem por completo se você desinstalar o aplicativo ou apagar os dados dele nas configurações do Android (Configurações → Apps → Aguantín → Armazenamento → Limpar dados).</p>
+<p>Estas informações são guardadas no armazenamento privado do aplicativo e não saem dele, a não ser que você exporte o histórico ou passe os dados para um celular novo. Elas desaparecem por completo se você desinstalar o aplicativo ou apagar os dados dele nas configurações do Android (Configurações → Apps → Aguantín → Armazenamento → Limpar dados).</p>
 <ul>
   <li><strong>As leituras da bateria</strong>: a data e a hora, o nível, se está carregando, o tipo de carregador (de tomada, USB ou sem fio), a temperatura, a tensão, a corrente aproximada e o contador de carga do celular. Com o aplicativo fechado, elas são feitas em segundo plano, mais ou menos a cada 15 minutos e com mais frequência durante a recarga.</li>
   <li><strong>As suas recargas</strong>: quando cada uma começou e terminou, de que nível a que nível, com qual carregador, a temperatura e a corrente mais altas, e quanto entrou.</li>
@@ -91,7 +91,7 @@
 <h2>Permissões que o aplicativo solicita</h2>
 <table>
   <tr><th>Permissão</th><th>Para quê</th></tr>
-  <tr><td>Notificações (opcional)</td><td>Os alertas que você escolher: ao chegar ao nível de carga que você definir (80% por padrão), de temperatura alta, de bateria fraca e de “está em 100% há horas”, e a notificação com o status, se você ativá-la. É solicitada com uma explicação e você pode removê-la nas configurações do Android; sem ela, o aplicativo funciona, mas não avisa.</td></tr>
+  <tr><td>Notificações (opcional)</td><td>Os alertas que você escolher: ao chegar ao nível de carga que você definir (80% por padrão), de temperatura alta, de bateria fraca, de carregamento mais lento que o normal e de “está em 100% há horas”, e a notificação com o status, se você ativá-la. É solicitada com uma explicação e você pode removê-la nas configurações do Android; sem ela, o aplicativo funciona, mas não avisa.</td></tr>
   <tr><td>Executar ao iniciar o celular</td><td>Programar de novo as leituras em segundo plano e os alertas depois que o celular é reiniciado.</td></tr>
   <tr><td>Manter o celular ativo por um momento</td><td>É usada pela biblioteca do Android que faz as leituras em segundo plano (WorkManager), para concluir cada leitura curta.</td></tr>
   <tr><td>Internet e estado da rede</td><td>A publicidade.</td></tr>
@@ -103,7 +103,7 @@
 <table>
   <tr><th>Serviço</th><th>Para quê</th><th>Política dele</th></tr>
   <tr><td>Google AdMob</td><td>Publicidade e formulário de consentimento</td><td><a href="https://policies.google.com/technologies/ads">policies.google.com/technologies/ads</a></td></tr>
-  <tr><td>Google Play</td><td>A avaliação dentro do app, e os links de “Mais apps” e “Compartilhar o app”, só se você os usar</td><td><a href="https://policies.google.com/privacy">policies.google.com/privacy</a></td></tr>
+  <tr><td>Google Play</td><td>A avaliação dentro do app, e os links de “Mais apps”, de “Compartilhar o app” e do anúncio dos nossos aplicativos, só se você os usar</td><td><a href="https://policies.google.com/privacy">policies.google.com/privacy</a></td></tr>
   <tr><td>Hostinger</td><td>O e-mail de contato: armazena as mensagens que você nos envia</td><td><a href="https://www.hostinger.com/legal/dpa">hostinger.com/legal/dpa</a></td></tr>
 </table>
 
@@ -113,13 +113,13 @@
 
 <h2>Base legal e conservação</h2>
 <p><strong>Base jurídica.</strong> O que é processado no seu celular não chega à JR Soft: as suas leituras, as suas recargas, os seus testes e as suas configurações são guardados para que o aplicativo faça o que você pede (art. 6.1.b do GDPR). Para o que sai dele: (1) publicidade personalizada e uso do armazenamento do dispositivo para fins publicitários no EEE, no Reino Unido e na Suíça: o seu consentimento, que você dá ou recusa no formulário do Google e pode retirar em <em>Configurações → Opções de privacidade dos anúncios</em> (art. 6.1.a do GDPR e art. 22.2 da LSSI-CE espanhola ou a norma equivalente do seu país); (2) publicidade não personalizada, a sua medição, os registros técnicos e a prevenção de fraudes: o legítimo interesse em financiar um aplicativo gratuito, em que ele funcione bem e em protegê-lo contra fraudes (art. 6.1.f do GDPR); (3) se você nos escrever: o legítimo interesse em responder e resolver o que você nos contar (art. 6.1.f do GDPR). O Google trata os dados do AdMob como controlador independente, com as suas próprias políticas.</p>
-<p>Os dados guardados no seu celular permanecem lá até que você os apague, desinstale o aplicativo ou apague os dados dele. O histórico não tem limite de dias: cresce pouco, porque guarda no máximo uma leitura a cada 4 minutos. Este aplicativo não conserva nenhum dado fora do seu celular, exceto as mensagens que você nos envia, que são apagadas quando o assunto é resolvido e, no máximo, um ano depois de recebidas; o Google conserva os dele de acordo com as suas políticas.</p>
+<p>Os dados guardados no seu celular permanecem lá até que você os apague, desinstale o aplicativo ou apague os dados dele. O histórico não tem limite de dias: cresce pouco, porque guarda no máximo uma leitura a cada 4 minutos, exceto quando muda o nível, o estado da carga ou o carregador. Este aplicativo não conserva nenhum dado fora do seu celular, exceto as mensagens que você nos envia, que são apagadas quando o assunto é resolvido e, no máximo, um ano depois de recebidas; o Google conserva os dele de acordo com as suas políticas.</p>
 
 <h2>Segurança</h2>
 <p>O que o aplicativo guarda fica no armazenamento privado dele, que o Android não deixa outros aplicativos acessarem, e não é enviado ao backup na nuvem. O aplicativo não tem servidores nem contas próprias que possam sofrer um vazamento, e não recebe dados da internet que não sejam os anúncios. O arquivo que você exporta é criado em uma pasta privada do aplicativo e só sai dela quando você o compartilha. As conexões do SDK de anúncios do Google são criptografadas (TLS). As mensagens que você nos envia ficam guardadas em contas de e-mail que só a JR Soft usa, com os provedores explicados nesta política, e são apagadas nos prazos indicados acima.</p>
 
 <h2>Seus direitos</h2>
-<p>Se você reside no Espaço Econômico Europeu, no Reino Unido ou na Suíça, o Regulamento Geral sobre a Proteção de Dados da UE, ou GDPR (ou a lei equivalente do seu país) reconhece a você os direitos de acesso, retificação, eliminação, limitação, portabilidade e oposição. Na prática, e como este aplicativo não guarda nenhum dado associado à sua pessoa fora do seu celular, exceto as mensagens que você nos tenha enviado:</p>
+<p>Se você reside no Espaço Econômico Europeu, no Reino Unido ou na Suíça, o Regulamento Geral sobre a Proteção de Dados da UE, ou GDPR (ou a lei equivalente do seu país) reconhece a você os direitos de acesso, retificação, eliminação, limitação, portabilidade e oposição. Na prática, e como este aplicativo não guarda nenhum dado associado à sua pessoa fora do seu celular, exceto as mensagens que você nos tenha enviado (para pedir uma cópia delas, ou para que as corrijamos ou apaguemos, escreva para <a href="mailto:contacto@jrsoft.es">contacto@jrsoft.es</a>):</p>
 <ul>
   <li><strong>Acesso e portabilidade:</strong> tudo o que o aplicativo guarda você vê nele (Histórico, Saúde e o teste de carregadores), e pode levar com você usando “Exportar o histórico (CSV)”.</li>
   <li><strong>Retificação e eliminação:</strong> você pode mudar ou remover a capacidade original, apagar cada teste de carregador, apagar todos os dados do aplicativo nas configurações do Android ou desinstalá-lo. O ID de publicidade é redefinido ou excluído nas configurações do Android.</li>
